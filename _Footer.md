@@ -1,1 +1,0 @@
-## _**(This guide is borrowed from [BigWigs Wiki](https://github.com/BigWigsMods/BigWigs/wiki/Translating-a-Locale) with minor changes)**_
