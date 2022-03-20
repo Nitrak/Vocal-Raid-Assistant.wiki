@@ -14,8 +14,6 @@ Here:
 
     VocalRaidAssistant/Locales/[locale].lua
 
-If your desired locale file does not exist remember to also add it in the locales.xml.
-
 I'm not going to do a guide on how to maintain a fork, but if you're fuzzy on how pull requests work, you can check out Creating a pull request from a fork on GitHub.
 
 ## Updating files on GitHub through the web editor
