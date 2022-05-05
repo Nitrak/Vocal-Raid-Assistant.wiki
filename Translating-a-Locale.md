@@ -33,6 +33,8 @@ While you can skip creating a branch, it's a good habit to form while working on
 
 Now that you have your personal repository set up, it's time to make some changes!
 
+Note: Please make branches from https://github.com/Nitrak/Vocal-Raid-Assistant/tree/development and make pull requests to the same branch.
+
 ### Committing changes
 To find which files might need to be updated for your locale click on Find file to open the file finder and type in your locale followed by .lua. This should list all of the locale files for your locale.
 
@@ -50,7 +52,7 @@ When you're done translating the file, click the green Commit changes button to 
 
 Keep editing files and making commits until you're happy with everything. You can go back and edit a file you've already made changes on and make another commit if needed. All of your changes will be combined into a single commit at the end, so don't worry about making too many.
 
-Now it's time to create a pull request to submit your changes back to us!
+Now it's time to create a pull request to submit your changes back to us! (Please target branch: [development](https://github.com/Nitrak/Vocal-Raid-Assistant/tree/development))
 
 ### Creating a pull request
 If you've been back to the main code page for your repository or the main repository, you've probably seen a yellow box with a green Compare & pull request button in it. It's time to click on it to make a pull request.
